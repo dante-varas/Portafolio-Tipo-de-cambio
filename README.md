@@ -188,4 +188,13 @@ Los modelos lineales no le ganan al paseo aleatorio. Los de árboles sí, con un
 | Kimberly Cerda | Base SQLite y vista (`consolidacion.sql`) | Modelos de pronóstico (`modelos.py`) |
 | Micaela Villarroel | Documentación (`README.md`) | README final, informe y presentación |
 
+## Referencias
+
+- Banco Central de Chile. Base de Datos Estadísticos (BDE), API SieteRestWS. https://si3.bcentral.cl
+- Federal Reserve Bank of St. Louis. FRED Economic Data. https://fred.stlouisfed.org
+- Meese, R. y Rogoff, K. (1983). Empirical exchange rate models of the seventies: Do they fit out of sample? *Journal of International Economics*, 14(1-2), 3-24.
+- Pedregosa, F. et al. (2011). Scikit-learn: Machine Learning in Python. *Journal of Machine Learning Research*, 12, 2825-2830.
+- Cuevas, L. (2026). Material del curso Ciencia de Datos para la Economía, unidades 2 y 4. Universidad Diego Portales.
+
+---
 **Profesor:** Luis Cuevas Parra
