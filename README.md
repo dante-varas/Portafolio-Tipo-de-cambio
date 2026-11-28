@@ -178,6 +178,21 @@ La base no se sube al repositorio: cada integrante la genera con `carga_db.py`.
 Los modelos lineales no le ganan al paseo aleatorio. Los de árboles sí, con una mejora moderada: el Random Forest baja el error cuadrático en 9,2%, por eso es el modelo que usa el dashboard.
 
 ---
+## Conclusiones y limitaciones
+
+**Qué responde el análisis.** A octubre de 2026 el dólar está en 982,3 pesos, con un alza interanual de 3,0% y por sobre su promedio móvil de 3 meses, después de varios meses de caídas. El repunte coincide con un dólar global más fuerte y un diferencial de tasas más estrecho. Para pronosticar a un mes, los modelos lineales no le ganan al paseo aleatorio, pero los de árboles sí: el Random Forest reduce el error cuadrático en 9,2%. El tipo de cambio sigue siendo muy difícil de anticipar y la mejora es moderada.
+
+**Qué no responde.** El modelo no explica causas: muestra qué variables ayudan a pronosticar, no por qué se mueve el dólar. Tampoco sirve para horizontes largos: después del primer mes la proyección se mantiene plana y el intervalo se abre de ±56 a ±138 pesos.
+
+**Limitaciones.**
+- La muestra es mensual y empieza en 2013, por lo que hay pocas observaciones para entrenar.
+- La TPM no entró como predictor, porque su descarga desde la API del BCCh falló en algunos computadores del grupo.
+- Los datos son los publicados hoy, con revisiones, y no los que se conocían en cada fecha.
+- El resultado depende del período evaluado (2020-2026), que incluye la pandemia.
+
+**Con más tiempo o datos.** Usaríamos datos diarios o semanales, expectativas de mercado (forwards o la Encuesta de Expectativas Económicas) y la TPM, y probaríamos horizontes de 3 y 6 meses.
+
+---
 
 ## Integrantes
 
